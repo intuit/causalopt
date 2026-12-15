@@ -157,3 +157,26 @@ CausalOpt is designed for scenarios where you need to:
 2. **Optimize decision boundaries**: Find the threshold that maximizes a desired outcome while accounting for uncertainty
 3. **Policy evaluation**: Estimate treatment effects in settings with sharp cutoffs (e.g., eligibility thresholds, scoring systems)
 4. **A/B test alternatives**: When randomized experiments aren't feasible, use RDD to estimate causal effects from observational data with natural thresholds
+
+## Citation
+
+If you use CausalOpt in your research or work, please cite our SciPy 2026 paper:
+
+> Chagas, L. S., & Basu, A. (2026). The Missing Lever in Machine Learning Deployment: Threshold Tuning using Regression Discontinuity. *Proceedings of the 25th Python in Science Conference* (SciPy 2026), 265–270. [https://doi.org/10.25080/txph5256](https://doi.org/10.25080/txph5256)
+
+```bibtex
+@inproceedings{chagas2026missing,
+  title     = {The Missing Lever in Machine Learning Deployment: Threshold Tuning using Regression Discontinuity},
+  author    = {Chagas, Lucas Squarize and Basu, Avik},
+  booktitle = {Proceedings of the 25th Python in Science Conference},
+  series    = {SciPy 2026},
+  pages     = {265--270},
+  year      = {2026},
+  month     = jul,
+  issn      = {2575-9752},
+  doi       = {10.25080/txph5256},
+  url       = {https://proceedings.scipy.org/articles/txph5256}
+}
+```
+
+GitHub also reads [`CITATION.cff`](CITATION.cff) and shows a **Cite this repository** button on the repo page with APA and BibTeX exports.

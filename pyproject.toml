@@ -35,6 +35,7 @@ dependencies = [
 Homepage = "https://github.com/intuit/causalopt"
 Repository = "https://github.com/intuit/causalopt"
 Issues = "https://github.com/intuit/causalopt/issues"
+Paper = "https://doi.org/10.25080/txph5256"
 
 [tool.poetry]
 packages = [{include = "causalopt"}]

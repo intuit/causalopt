@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use CausalOpt in your work, please cite the paper below."
+type: software
+title: "CausalOpt: Causal Optimizer"
+abstract: >-
+  CausalOpt is a Python package for causal inference using Regression
+  Discontinuity Design (RDD). It estimates treatment effects at decision
+  thresholds and tunes binary and multiclass thresholds for machine learning
+  models.
+authors:
+  - family-names: Chagas
+    given-names: Lucas Squarize
+    affiliation: "Intuit, Inc."
+  - family-names: Basu
+    given-names: Avik
+    affiliation: "Intuit, Inc.; PyOpenSci"
+repository-code: "https://github.com/intuit/causalopt"
+url: "https://github.com/intuit/causalopt"
+license: Apache-2.0
+keywords:
+  - causal inference
+  - regression discontinuity
+  - threshold optimization
+  - machine learning
+preferred-citation:
+  type: conference-paper
+  title: "The Missing Lever in Machine Learning Deployment: Threshold Tuning using Regression Discontinuity"
+  authors:
+    - family-names: Chagas
+      given-names: Lucas Squarize
+      affiliation: "Intuit, Inc."
+    - family-names: Basu
+      given-names: Avik
+      affiliation: "Intuit, Inc.; PyOpenSci"
+  collection-title: "Proceedings of the 25th Python in Science Conference"
+  conference:
+    name: "SciPy 2026"
+  year: 2026
+  month: 7
+  start: 265
+  end: 270
+  issn: "2575-9752"
+  doi: "10.25080/txph5256"
+  url: "https://proceedings.scipy.org/articles/txph5256"
